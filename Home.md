@@ -42,6 +42,8 @@ flow. There are also movable bridges (perhaps logs).
 Globe
 Biosphere
 
+Physics platformer where you are a ball. Cursor keys apply torque. Some other ability also, eg. hold space to freeze momentum.
+
 Abstract game set on surface of a sphere.
 
 3D Puzzle game about connecting spheres (like molecules). Different colour
