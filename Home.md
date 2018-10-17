@@ -76,9 +76,19 @@ when all spheres are fully connected.
 
 **Spherical Shooter**
 
-Geometry wars but set on a sphere.  Like "Super Geometry Dust", which itself is a ripoff of a PS3 online-only game whose name I forget.
+Geometry wars but set on a sphere.
+
+Like "Super Geometry Dust":
 
 https://www.youtube.com/watch?v=05ERPE-p8mo
+
+Which itself is a ripoff of "Super Stardust HD":
+
+https://www.youtube.com/watch?v=-UPZ3L_MMJ0
+
+Also "Geometry Wars 3" did this sort of stuff (but the game was written without the involvement of Stephen Cakebread, the series' sole author in all previous games, so blah).
+
+https://www.youtube.com/watch?v=0dQuUtQWCQE
 
 **Spherical world**
 
