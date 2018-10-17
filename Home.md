@@ -1,5 +1,6 @@
 **pyweek26**
 
+---
 # Stranded
 
 > *Abstract ideas*
@@ -20,6 +21,7 @@ one coconut tree. Play over 30 days - you have to survive and create the means
 to get off the island. Each day you can do only one action. Days last ~30
 seconds.
 
+---
 # Flow
 
 > *Abstract ideas*
@@ -56,6 +58,7 @@ flow. There are also movable bridges (perhaps logs).
 
 Gliding platformer-y game where you pilot a plane through a level.  Your wonky engine runs hot so you have to glide for long sections, using your engine to go up only sparingly (you have to let the air flow over your engine to cool it).
 
+---
 # Sphere
 
 > *Abstract ideas*
@@ -106,6 +109,7 @@ will depart.
 * weird N64 Tetris game where you drop pieces on the outside of a sphere.  Goal is to eat your way to the (glowing) center.  Rockin' techno soundtrack, considering the limitations of the N64!
 
 
+---
 # Alien biology
 
 **Alien DNA Mutator**
@@ -124,6 +128,7 @@ Example:
 * There's an alien orchid that enjoys boiling water.  You have to grab a carafe, fill it with water at the sink, put it in the oven to heat it to boiling, then serve it to the plant.
 
 
+---
 # On rails
 
 **Trader Train**
