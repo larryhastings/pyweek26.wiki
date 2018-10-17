@@ -32,6 +32,8 @@ A simple shoot-em-up game that starts slow and gets faster and faster. It zooms
 out and you also get more powerful; there's screen shake and many other
 effects. Taking a hit kills your flow, and you have to build up again.
 
+*I like this idea!  It makes me think of Geometry Wars, which is a favorite.  It gets faster by granular chunks, based on how many HP of damage you've caused the enemies.*
+
 **Flow of water**
 
 Impulse platformer, underwater. Water flow carries player.
@@ -71,6 +73,12 @@ Abstract game set on surface of a sphere.
 spheres can make different numbers of connections. Each sphere must be placed
 before you get the next sphere (but you can backtrack). Puzzle is only complete
 when all spheres are fully connected.
+
+**Spherical Shooter**
+
+Geometry wars but set on a sphere.  Like "Super Geometry Dust", which itself is a ripoff of a PS3 online-only game whose name I forget.
+
+https://www.youtube.com/watch?v=05ERPE-p8mo
 
 **Spherical world**
 
