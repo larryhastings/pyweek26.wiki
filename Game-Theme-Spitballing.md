@@ -3,7 +3,9 @@
 > *Abstract ideas*
 > 
 > * Implies lacking transport?
-> * Or: perform a task while stranded
+> * Perform a task while stranded
+> * A stretch, but: something to do with strands, e.g. strands of hair, strands of DNA
+> * In British English, a "strand" is a beach or shore (specifically adjoining an ocean?)
 
 **Escape The Island**
 
@@ -46,10 +48,12 @@ This idea may be too close to "Beneath the Ice"
 
 You are restricted to the land. However You have the ability to
 drop/throw mines in the water which then move with the flow.  Drop mines with
-good planning and timing to solve puzzles and get to the exit. Mine types:
-contact mine, timed mine. Mine explosions briefly change flow; this can be used
-to send mines into new places. Destroying certain blocks (eg. dams) changes
-flow. There are also movable bridges (perhaps logs).
+good planning and timing to solve puzzles and get to the exit.
+* Mine types: contact mine, timed mine.
+* Mine explosions briefly change flow; this can be used
+to send mines into new places.
+* Destroying certain blocks (eg. dams) changes flow.
+* There are also movable bridges (perhaps logs).
 
 **Airflow**
 
