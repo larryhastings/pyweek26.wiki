@@ -22,9 +22,10 @@ seconds.
 
 # Flow
 
-*Abstract ideas*
-* Flow can mean "getting in the zone".
-* Flow can refer to the flow of water or air.
+> *Abstract ideas*
+>
+> * Flow can mean "getting in the zone".
+> * Flow can refer to the flow of water or air.
 
 **Accelerating shooter**
 
@@ -57,9 +58,10 @@ Gliding platformer-y game where you pilot a plane through a level.  Your wonky e
 
 # Sphere
 
-*Abstract ideas*
-* Globe
-* Biosphere
+> *Abstract ideas*
+> 
+> * Globe
+> * Biosphere
 
 **Physics platformer**
 
@@ -120,6 +122,7 @@ that alien. You can only hold the DNA of the last alien you extracted.
 Example:
 * There's a row of carnivorous plants along one wall. Now and then you have to feed them.  Go to the fridge to get a plate of meat, then take to the cutting station to cut it, then serve it to the plant.
 * There's an alien orchid that enjoys boiling water.  You have to grab a carafe, fill it with water at the sink, put it in the oven to heat it to boiling, then serve it to the plant.
+
 
 # On rails
 
