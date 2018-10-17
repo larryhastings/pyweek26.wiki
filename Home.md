@@ -1,6 +1,3 @@
-**pyweek26**
-
----
 # Stranded
 
 > *Abstract ideas*
