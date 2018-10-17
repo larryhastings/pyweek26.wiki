@@ -1,7 +1,5 @@
 # Stranded
 
-> *Abstract ideas*
-> 
 > * Implies lacking transport?
 > * Perform a task while stranded
 > * A stretch, but: something to do with strands, e.g. strands of hair, strands of DNA
@@ -23,8 +21,6 @@ seconds.
 ---
 # Flow
 
-> *Abstract ideas*
->
 > * Flow can mean "getting in the zone".
 > * Flow can refer to the flow of water or air.
 
@@ -62,8 +58,6 @@ Gliding platformer-y game where you pilot a plane through a level.  Your wonky e
 ---
 # Sphere
 
-> *Abstract ideas*
-> 
 > * Globe
 > * Biosphere
 
