@@ -121,6 +121,14 @@ https://www.youtube.com/watch?v=mDqCEbRmdrw
 
 Maybe you start at the south pole of the sphere and need to get to the north pole before time runs out.  But as time elapses, there's a growing veil of death creeping outward form the south pole, closing off old paths.  There are jewels sprinkled around the level.  How many can you collect and still safely make it to the exit?
 
+*Spherical infinite maze*
+
+Start with Super Hexagon:
+
+https://www.youtube.com/watch?v=2sz0mI_6tLQ
+
+You're a person on the surface of a sphere.  You have to walk from the south pole to the north pole.  The north pole is emitting moving walls which cling to the surface of the sphere.  You have to navigate through the walls as they pass by.  You only have so much time to make it.
+
 ---
 # Alien biology
 
