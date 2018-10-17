@@ -61,7 +61,7 @@ will depart.
 # Alien biology
 
 Collect samples of Alien DNA. Each extracted DNA gives some of the ability of
-that alien. You can only hold the DNA of the last alien you extracted.
+that alien. You can only hold the DNA of the last alien you extracted.  *This makes me think of a Mega Man type game.  But that suggests "you remember all the different DNA and you can switch between the ones you have so far".*
 
 # On rails
 
@@ -69,3 +69,5 @@ Build a train while it is moving. Pick up/sell goods at stations. Between
 stations optimise your train, serve passengers etc.
 
 3D on-rails shooter. Maybe on a literal train.
+
+Combine those two ideas!  2D game.  You're a train on a looping track.  You never stop moving, though maybe you can temporarily brake or boost.  There are aliens flying around shooting at you.  You can shoot forward, left, or right.  At occasional spots in the track are switches you can toggle with a keypress to alter your path.  (Idea: use My Sincere Apology viewpoint?  You're always centered on the screen and the world scrolls around you.)
