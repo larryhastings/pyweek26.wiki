@@ -7,6 +7,7 @@ Implies lacking transport?
 Goal: acquire transport
 
 Complete crafting tree to get a vessel
+
 Hitchhike from island to island
 
 Or: perform a task while stranded
@@ -37,17 +38,19 @@ contact mine, timed mine. Mine explosions briefly change flow; this can be used
 to send mines into new places. Destroying certain blocks (eg. dams) changes
 flow. There are also movable bridges (perhaps logs).
 
+Airflow: gliding platformer-y game where you pilot a plane through a level.  Your wonky engine runs hot so you have to glide for long sections, using your engine to go up only sparingly (you have to let the air flow over your engine to cool it).
+
 # Sphere
 
 Globe
 Biosphere
 
-Physics platformer where you are a ball. Cursor keys apply torque. Some other ability also, eg. hold space to freeze momentum.
+Physics platformer where you are a ball. Cursor keys apply torque. Some other ability also, eg. hold space to freeze momentum. *could be the impulse platformer, if the world were a sphere that rotated beneath you.  There could be multiple spheres; gravity pulls you towards the center of the nearest sphere, a la Super Mario Galaxy.*
 
 Abstract game set on surface of a sphere.
 
 3D Puzzle game about connecting spheres (like molecules). Different colour
-spheres can make different numbers of connections. Each sphere mst be placed
+spheres can make different numbers of connections. Each sphere must be placed
 before you get the next sphere (but you can backtrack). Puzzle is only complete
 when all spheres are fully connected.
 
@@ -57,6 +60,11 @@ ships and flights, but don't let the planes/ships crash into each other! Ships
 and planes follow a great circle. Choose what cargo types each ship/plan will
 carry. Simple "scheduler" let you choose what days of the week a flight/voyage
 will depart.
+
+Tetrisphere:
+* https://www.youtube.com/watch?v=VLSKnVJMvHg
+* weird N64 Tetris game where you drop pieces on the outside of a sphere.  Goal is to eat your way to the (glowing) center.  Rockin' techno soundtrack, considering the limitations of the N64!
+
 
 # Alien biology
 
