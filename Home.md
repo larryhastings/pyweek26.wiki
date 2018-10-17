@@ -2,10 +2,10 @@
 
 # Stranded
 
-*Abstract ideas*
-
-* Implies lacking transport?
-* Or: perform a task while stranded
+> *Abstract ideas*
+> 
+> * Implies lacking transport?
+> * Or: perform a task while stranded
 
 **Escape The Island**
 
