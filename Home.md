@@ -89,6 +89,7 @@ will depart.
 # Alien biology
 
 **Alien DNA Mutator**
+
 Collect samples of Alien DNA. Each extracted DNA gives some of the ability of
 that alien. You can only hold the DNA of the last alien you extracted.
 
