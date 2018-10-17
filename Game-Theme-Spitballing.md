@@ -90,14 +90,18 @@ Also "Geometry Wars 3" did this sort of stuff (but the game was written without 
 
 https://www.youtube.com/watch?v=0dQuUtQWCQE
 
-**Spherical world**
+**Global Transport Sim**
 
 The world is a sphere containing a number of cities. There is cargo to move to
 different destinations. Connect the cities with
-ships and flights, but don't let the planes/ships crash into each other! Ships
-and planes follow a great circle. Choose what cargo types each ship/plan will
-carry. Simple "scheduler" let you choose what days of the week a flight/voyage
-will depart.
+ships and flights.
+
+* Buy ship/plane
+* Select start city and end city
+* Choose schedule
+* Choose cargo options
+
+Ships and planes follow a great circle. But don't let the planes/ships crash into each other! If they are about to crash, time slows down, an alert shows, and you have to react quickly! Re-route one of the vehicles to another city. Try not to cause another collision!
 
 **Tetrisphere**
 * https://www.youtube.com/watch?v=VLSKnVJMvHg
