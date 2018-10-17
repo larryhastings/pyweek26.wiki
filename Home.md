@@ -2,15 +2,16 @@
 
 # Stranded
 
-Implies lacking transport?
+*Abstract ideas*
 
-Goal: acquire transport
+* Implies lacking transport?
+* Or: perform a task while stranded
 
-Complete crafting tree to get a vessel
+**Escape The Island**
 
-Hitchhike from island to island
-
-Or: perform a task while stranded
+* Goal: acquire transport
+* Complete crafting tree to get a vessel
+* Hitchhike from island to island
 
 **Tiny adventure game**
 
@@ -21,7 +22,9 @@ seconds.
 
 # Flow
 
-Flow can mean "getting in the zone".
+*Abstract ideas*
+* Flow can mean "getting in the zone".
+* Flow can refer to the flow of water or air.
 
 **Accelerating shooter**
 
@@ -52,8 +55,9 @@ Gliding platformer-y game where you pilot a plane through a level.  Your wonky e
 
 # Sphere
 
-Globe
-Biosphere
+*Abstract ideas*
+* Globe
+* Biosphere
 
 **Physics platformer**
 
@@ -89,6 +93,14 @@ Collect samples of Alien DNA. Each extracted DNA gives some of the ability of
 that alien. You can only hold the DNA of the last alien you extracted.
 
 *This makes me think of a Mega Man type game.  But that suggests "you remember all the different DNA and you can switch between the ones you have so far".*
+
+**Alien Hothouse**
+
+2D top-down levels.  Gameplay something like a modern "cooking" game, "Cook! Serve! Delicious!", probably closer to "Overcooked".  You're tending a hothouse full of alien plants.  Each one has needs which crop up at random times, which are announced by the plant via something like a speech bubble.  You need to go to various stations and perform simple tasks in order to satisfy the plants' needs.  The needs have a countdown timer, and if not met the plant gives up and loses health.
+
+Example:
+* There's a row of carnivorous plants along one wall. Now and then you have to feed them.  Go to the fridge to get a plate of meat, then take to the cutting station to cut it, then serve it to the plant.
+* There's an alien orchid that enjoys boiling water.  You have to grab a carafe, fill it with water at the sink, put it in the oven to heat it to boiling, then serve it to the plant.
 
 # On rails
 
