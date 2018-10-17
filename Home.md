@@ -12,7 +12,9 @@ Hitchhike from island to island
 
 Or: perform a task while stranded
 
-Tiny adventure game: you are stranded on a desert island. On the island is just
+**Tiny adventure game**
+
+You are stranded on a desert island. On the island is just
 one coconut tree. Play over 30 days - you have to survive and create the means
 to get off the island. Each day you can do only one action. Days last ~30
 seconds.
@@ -21,31 +23,43 @@ seconds.
 
 Flow can mean "getting in the zone".
 
+**Accelerating shooter**
+
 A simple shoot-em-up game that starts slow and gets faster and faster. It zooms
 out and you also get more powerful; there's screen shake and many other
 effects. Taking a hit kills your flow, and you have to build up again.
 
-Flow of water: impulse platformer, underwater. Water flow carries player.
+**Flow of water**
+
+Impulse platformer, underwater. Water flow carries player.
 Player jets create reaction flow. There are also bubbles. Bubbles are buoyant,
 and can be used to solve puzzles. Or perhaps you can swim around, but you have
 to get a heavy object that you can't swim with to the goal to finish the level.
 This idea may be too close to "Beneath the Ice"
 
-Bomb plumber: You are restricted to the land. However You have the ability to
+**Bomb plumber**
+
+You are restricted to the land. However You have the ability to
 drop/throw mines in the water which then move with the flow.  Drop mines with
 good planning and timing to solve puzzles and get to the exit. Mine types:
 contact mine, timed mine. Mine explosions briefly change flow; this can be used
 to send mines into new places. Destroying certain blocks (eg. dams) changes
 flow. There are also movable bridges (perhaps logs).
 
-Airflow: gliding platformer-y game where you pilot a plane through a level.  Your wonky engine runs hot so you have to glide for long sections, using your engine to go up only sparingly (you have to let the air flow over your engine to cool it).
+**Airflow**
+
+Gliding platformer-y game where you pilot a plane through a level.  Your wonky engine runs hot so you have to glide for long sections, using your engine to go up only sparingly (you have to let the air flow over your engine to cool it).
 
 # Sphere
 
 Globe
 Biosphere
 
+**Physics platformer**
+
 Physics platformer where you are a ball. Cursor keys apply torque. Some other ability also, eg. hold space to freeze momentum. *could be the impulse platformer, if the world were a sphere that rotated beneath you.  There could be multiple spheres; gravity pulls you towards the center of the nearest sphere, a la Super Mario Galaxy.*
+
+**Abstract puzzler**
 
 Abstract game set on surface of a sphere.
 
@@ -54,6 +68,8 @@ spheres can make different numbers of connections. Each sphere must be placed
 before you get the next sphere (but you can backtrack). Puzzle is only complete
 when all spheres are fully connected.
 
+**Spherical world**
+
 The world is a sphere containing a number of cities. There is cargo to move to
 different destinations. Connect the cities with
 ships and flights, but don't let the planes/ships crash into each other! Ships
@@ -61,21 +77,32 @@ and planes follow a great circle. Choose what cargo types each ship/plan will
 carry. Simple "scheduler" let you choose what days of the week a flight/voyage
 will depart.
 
-Tetrisphere:
+**Tetrisphere**
 * https://www.youtube.com/watch?v=VLSKnVJMvHg
 * weird N64 Tetris game where you drop pieces on the outside of a sphere.  Goal is to eat your way to the (glowing) center.  Rockin' techno soundtrack, considering the limitations of the N64!
 
 
 # Alien biology
 
+**Alien DNA Mutator**
 Collect samples of Alien DNA. Each extracted DNA gives some of the ability of
-that alien. You can only hold the DNA of the last alien you extracted.  *This makes me think of a Mega Man type game.  But that suggests "you remember all the different DNA and you can switch between the ones you have so far".*
+that alien. You can only hold the DNA of the last alien you extracted.
+
+*This makes me think of a Mega Man type game.  But that suggests "you remember all the different DNA and you can switch between the ones you have so far".*
 
 # On rails
+
+**Trader Train**
 
 Build a train while it is moving. Pick up/sell goods at stations. Between
 stations optimise your train, serve passengers etc.
 
+**3D on-rails shooter**
+
 3D on-rails shooter. Maybe on a literal train.
 
-Combine those two ideas!  2D game.  You're a train on a looping track.  You never stop moving, though maybe you can temporarily brake or boost.  There are aliens flying around shooting at you.  You can shoot forward, left, or right.  At occasional spots in the track are switches you can toggle with a keypress to alter your path.  (Idea: use My Sincere Apology viewpoint?  You're always centered on the screen and the world scrolls around you.)
+**2D on-rails shooter**
+
+2D game.  You're a train on a looping track.  You never stop moving, though maybe you can temporarily brake or boost.  There are aliens flying around shooting at you.  You can shoot forward, left, or right.  At occasional spots in the track are switches you can toggle with a keypress to alter your path. 
+
+* Use My Sincere Apology viewpoint?  You're always centered on the screen and the world scrolls around you.
