@@ -166,7 +166,12 @@ stations optimise your train, serve passengers etc.
 
 **2D on-rails shooter**
 
-2D game.  You're a train on a looping track.  You never stop moving, though maybe you can temporarily brake or boost.  There are aliens flying around shooting at you.  You can shoot forward, left, or right.  At occasional spots in the track are switches you can toggle with a keypress to alter your path. 
+2D game.  You're a train on a looping track.  You never stop moving, though maybe you can temporarily brake or boost.  There are aliens flying around shooting at you.  You can shoot forward, left, or right. Or towards the mouse cursor. At occasional spots in the track are switches you can toggle with a keypress to alter your path. 
 
 * Use My Sincere Apology viewpoint?  You're always centered on the screen and the world scrolls around you.
 * Actually I think I prefer this with a strict 2D topdown view.  You can shoot in four directions, and those are absolute rather than relative to your orientation.  Pressing up always shoots up, pressing left always shoots left.
+
+Or procedural tracks, so it feels like you're travelling somewhere.
+
+* Collect and deliver cargo. Your cargo takes damage from enemies.
+* Spend money on train upgrades.
