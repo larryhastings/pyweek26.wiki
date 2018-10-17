@@ -103,6 +103,23 @@ will depart.
 * https://www.youtube.com/watch?v=VLSKnVJMvHg
 * weird N64 Tetris game where you drop pieces on the outside of a sphere.  Goal is to eat your way to the (glowing) center.  Rockin' techno soundtrack, considering the limitations of the N64!
 
+**Spheroban**
+
+Sokoban but on a sphere.
+
+**Spherical Skater**
+
+You're in a maze on the surface of a sphere.  You have to get to the exit.  The trick: when you start moving in a direction, you don't stop until you hit something.
+
+Like Chip's Challenge ice levels but on a sphere:
+
+https://www.youtube.com/watch?v=RksxcYjccJA
+
+Or perhaps similar to the cynically-designed new mobile game "Tomb Of The Mask":
+
+https://www.youtube.com/watch?v=mDqCEbRmdrw
+
+Maybe you start at the south pole of the sphere and need to get to the north pole before time runs out.  But as time elapses, there's a growing veil of death creeping outward form the south pole, closing off old paths.  There are jewels sprinkled around the level.  How many can you collect and still safely make it to the exit?
 
 ---
 # Alien biology
