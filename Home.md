@@ -1,2 +1,2 @@
-[[Game Ideas Spitballing]]
+[[Game Idea Spitballing]]
 * [[Impulse Platformer]]
