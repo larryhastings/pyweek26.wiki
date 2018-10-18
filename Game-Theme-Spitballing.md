@@ -125,6 +125,8 @@ https://www.youtube.com/watch?v=mDqCEbRmdrw
 
 Maybe you start at the south pole of the sphere and need to get to the north pole before time runs out.  But as time elapses, there's a growing veil of death creeping outward form the south pole, closing off old paths.  There are jewels sprinkled around the level.  How many can you collect and still safely make it to the exit?
 
+- This game exists; iirc it's a hacking puzzle in a recent game, like a Deus Ex or Watchdogs or something - Dan
+
 *Spherical infinite maze*
 
 Start with Super Hexagon:
