@@ -138,6 +138,8 @@ You're a person on the surface of a sphere.  You have to walk from the south pol
 ---
 # Alien biology
 
+We can make the impulse platformer idea work here.
+
 **Alien DNA Mutator**
 
 Collect samples of Alien DNA. Each extracted DNA gives some of the ability of
@@ -152,6 +154,8 @@ that alien. You can only hold the DNA of the last alien you extracted.
 Example:
 * There's a row of carnivorous plants along one wall. Now and then you have to feed them.  Go to the fridge to get a plate of meat, then take to the cutting station to cut it, then serve it to the plant.
 * There's an alien orchid that enjoys boiling water.  You have to grab a carafe, fill it with water at the sink, put it in the oven to heat it to boiling, then serve it to the plant.
+
+*Alien undisection* - you are an alien in a lab - escape and find the bits of your body, which give you back powers, while killing the evil scientists.
 
 
 ---
