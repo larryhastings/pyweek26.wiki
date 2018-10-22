@@ -1,4 +1,4 @@
-Questions to answer:
+# Questions to answer
 
 * Can the player walk across bombs sitting on dry land?
 
@@ -8,7 +8,7 @@ Questions to answer:
 
 ***
 
-Todo:
+# Todo
 
 * Bomb types
   * Timed
