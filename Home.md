@@ -1,8 +1,10 @@
 # Questions to answer
 
 * Can the player walk across bombs sitting on dry land?
+  * No. Maybe they can kick them?
 
 * Should timed bombs display their countdown on their side somehow?  Maybe like an old-time film reel: https://www.youtube.com/watch?v=KCISG0phmbw
+  * No, I made them flash red. This means that players have to develop their own sense of the timing.
 
 * Should we allow the player to "leap" over one-tile-wide channels of water?
 
