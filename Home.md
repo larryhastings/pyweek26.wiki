@@ -28,7 +28,7 @@ Contact bombs would detonate when they were blasted, timed bombs would be made o
   * Freeze
   * Remote-detonated?
 
-* Draw bombs floating in water as half-submerged?
+* ~~Draw bombs floating in water as half-submerged?~~
 
 ***
 
