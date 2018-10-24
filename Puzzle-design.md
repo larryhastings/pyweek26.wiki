@@ -17,6 +17,11 @@ Some of the elements around which puzzles can be designed:
 * You can't fall in the water
 * Limit places to embark/disembark or move out of the way to, to create this constraint
 
+### Access
+
+* You can't get to a certain point without destroying a damn/bush
+* Combines with 'avoiding death' and 'ordering'
+
 ### When flow is active
 
 * Flow is only initiated when constraints are met
