@@ -5,13 +5,13 @@ Some of the elements around which puzzles can be designed:
 * Have to do a sequence of events in order
 * Having a limit on the number/types of bombs that can be carried imposes an ordering constraint
 
-## Timing
+### Timing
 
 * Place a bomb in the right place for it to explode in the right place
 * Placing multiple bombs in the right places multiplies the problem space
 * Use a freeze bomb (prevent other bombs exploding) in order to enable the timing you need
 
-## Avoiding Death
+### Avoiding Death
 
 * You can't be close to a bomb while it is exploding
 * You can't fall in the water
