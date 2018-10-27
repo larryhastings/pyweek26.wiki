@@ -5,6 +5,10 @@ Some of the elements around which puzzles can be designed:
 * Have to do a sequence of events in order
 * Having a limit on the number/types of bombs that can be carried imposes an ordering constraint
 
+### Bomb Availability
+
+* There are more dams than bombs/triggers - you have to use bombs carefully
+
 ### Timing
 
 * Place a bomb in the right place for it to explode in the right place
