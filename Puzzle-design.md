@@ -1,3 +1,6 @@
+* Go one space further by standing on a bomb and throwing a bomb ahead of yourself, then using it to get to safety faster!
+* Place a dam such that if you blow it up too early, the level is not completeable.
+
 Some of the elements around which puzzles can be designed:
 
 ### Ordering
